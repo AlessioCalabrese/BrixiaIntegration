@@ -1,0 +1,51 @@
+{
+  "_info": "Tabella clienti per l'estrazione dati dalle email. 'cerca' = parole cercate (senza distinzione maiuscole) in mittente, destinatari, oggetto e testo. Per ogni cliente si possono impostare: intestazione, mittente, tipo_leg, guardie, codice_fornitore, esecutore, codice_regex (espressione per ricavare il codice punto dall'oggetto/testo), tipi_servizio. I valori non indicati nel cliente vengono presi da 'predefiniti' e le celle corrispondenti vengono evidenziate in giallo (da verificare). Le celle senza valore restano vuote e vengono evidenziate in rosso. 'prefissi_punto' = iniziali degli id dei punti del cliente in puntiBrixia.csv, usate per abbinare il codice punto.",
+  "predefiniti": {
+    "intestazione": "cosmopol-spa-net-av",
+    "mittente": "cosmo-centrale-av",
+    "guardie": 1,
+    "codice_fornitore": "",
+    "esecutore": ""
+  },
+  "tipi_servizio": {
+    "_info": "espressione regolare -> id tipo servizio (vedi TipoServiziBrixia.xlsx). Un id che finisce con '?' e' una proposta: la cella resta gialla da verificare. Vince la prima espressione che corrisponde.",
+    "antirapina": "ar",
+    "ronda": "RON",
+    "piantone|piantonamento": "vaf",
+    "fiduciari": "por1"
+  },
+  "clienti": [
+    {
+      "nome": "Poste Italiane",
+      "cerca": [
+        "posteitaliane.it",
+        "poste italiane"
+      ],
+      "prefissi_punto": [
+        "POST"
+      ]
+    },
+    {
+      "nome": "Banca Sella",
+      "cerca": [
+        "sella.it",
+        "banca sella"
+      ],
+      "codice_regex": "\\b[A-Z]{2}\\d[A-Z]\\b",
+      "prefissi_punto": [
+        "BSE",
+        "SELL",
+        "BANC"
+      ]
+    },
+    {
+      "nome": "Amazon",
+      "cerca": [
+        "amazon"
+      ],
+      "prefissi_punto": [
+        "AMAZON"
+      ]
+    }
+  ]
+}

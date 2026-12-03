@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeTabState">
+    <option name="tabSessions">
+      <map>
+        <entry key="0">
+          <value>
+            <TabSessionState>
+              <option name="projectPath" value="C:\Progetti\BrixiaPrj" />
+              <option name="provider" value="claude" />
+              <option name="sessionId" value="b69457f5-a865-4b8c-ab8d-f75704008c63" />
+              <option name="cwd" value="C:\Progetti\BrixiaPrj" />
+              <option name="model" value="claude-sonnet-5-5" />
+              <option name="permissionMode" value="acceptEdits" />
+              <option name="claudeSupplierId" value="__cli_login__" />
+              <option name="codexSupplierId" value="__codex_cli_login__" />
+              <option name="ompApprovalMode" value="" />
+              <option name="reviewTargetId" value="ceea870f-bc52-46ec-89ed-835636d805f7" />
+            </TabSessionState>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
